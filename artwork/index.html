@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1024, initial-scale=1">
+  <title>phone screenshot</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone">
+  <div class="statusbar">
+    <div class="time">6:42</div>
+    <div class="status-icons" aria-hidden="true">
+      <svg class="cellular" viewBox="0 0 34 20"><rect x="0" y="13" width="5" height="7" rx="1"/><rect x="7" y="10" width="5" height="10" rx="1"/><rect x="14" y="7" width="5" height="13" rx="1"/><rect x="21" y="4" width="5" height="16" rx="1"/><rect x="28" y="1" width="5" height="19" rx="1" opacity=".35"/></svg>
+      <span class="carrier">5G</span>
+      <svg class="wifi" viewBox="0 0 30 20"><path d="M15 18.2 10.5 13a6.4 6.4 0 0 1 9 0L15 18.2z"/><path d="M5.7 9.3a13.3 13.3 0 0 1 18.6 0l-2.3 2.5a10.2 10.2 0 0 0-14 0L5.7 9.3z"/><path d="M1.2 5.4a19.5 19.5 0 0 1 27.6 0l-2.2 2.4a16.4 16.4 0 0 0-23.2 0L1.2 5.4z"/></svg>
+      <svg class="battery" viewBox="0 0 50 22"><rect x="1" y="2" width="42" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/><rect x="45" y="7" width="4" height="8" rx="2" fill="currentColor" opacity=".55"/><rect x="4" y="5" width="14" height="12" rx="3" fill="currentColor"/></svg>
+    </div>
+  </div>
+
+  <header class="conversation-header">
+    <div class="backlink"><span class="chevron"></span><span class="unread">12</span></div>
+    <div class="contact">
+      <div class="avatar"><span>AT</span></div>
+      <div class="contact-name">Andre (Taqueria Luz)</div>
+    </div>
+    <div class="callbuttons">
+      <svg viewBox="0 0 38 38" class="video-icon"><rect x="3" y="9" width="24" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M28 17.5 36 12v14l-8-5.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+      <svg viewBox="0 0 38 38" class="phone-icon"><path d="M8 5.5c1.2-.4 2.5.1 3.2 1.2l3 4.8c.7 1.1.4 2.5-.5 3.4l-2.2 2c1.7 3.5 4.4 6.2 7.9 7.9l2-2.2c.9-.9 2.3-1.2 3.4-.5l4.8 3c1.1.7 1.6 2 1.2 3.2l-1.4 3.6c-.5 1.2-1.7 1.9-3 1.6C13.7 31.3 6.7 24.3 4.5 12c-.3-1.3.4-2.5 1.6-3L8 5.5z"/></svg>
+    </div>
+  </header>
+
+  <main class="messages" aria-label="SMS conversation with delivery driver">
+    <div class="daystamp">Today <span>6:38 PM</span></div>
+
+    <div class="message incoming photo-message">
+      <img class="delivery-photo" src="../assets/goose-photo.jpg" alt="delivery photo">
+    </div>
+
+    <div class="message incoming text-message short">
+      <p>I left your al pastor burrito with the goose.</p>
+    </div>
+
+    <div class="message outgoing text-message">
+      <p>We don’t have a goose.</p>
+    </div>
+
+    <div class="message incoming text-message wide">
+      <p>Then whose goose is guarding it?</p>
+    </div>
+
+    <div class="message outgoing text-message wide">
+      <p>I’m at 4812 Birch. That’s not even my yard.</p>
+    </div>
+
+    <div class="message incoming text-message punchline">
+      <p>Do you want me to fight the goose?</p>
+    </div>
+  </main>
+
+  <footer class="composer">
+    <div class="plus">+</div>
+    <div class="entrybox"><span class="draft">NO</span><span class="cursor"></span></div>
+    <div class="send">↑</div>
+  </footer>
+  <div class="home-indicator"></div>
+</div>
+</body>
+</html>
